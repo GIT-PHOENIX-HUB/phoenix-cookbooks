@@ -1,0 +1,76 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "node",
+      "args": [
+        "/Users/shanewarehime/Library/Application Support/Claude/Claude Extensions/ant.dir.ant.anthropic.notes/server/index.js"
+      ],
+      "type": "stdio"
+    },
+    "imessage": {
+      "command": "node",
+      "args": [
+        "/Users/shanewarehime/Library/Application Support/Claude/Claude Extensions/ant.dir.ant.anthropic.imessage/server/index.js"
+      ],
+      "type": "stdio"
+    },
+    "osascript": {
+      "command": "node",
+      "args": [
+        "/Users/shanewarehime/Library/Application Support/Claude/Claude Extensions/ant.dir.gh.k6l3.osascript/server/index.js"
+      ],
+      "type": "stdio"
+    },
+    "chrome-control": {
+      "command": "node",
+      "args": [
+        "/Users/shanewarehime/Library/Application Support/Claude/Claude Extensions/ant.dir.ant.anthropic.chrome-control/server/index.js"
+      ],
+      "type": "stdio"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "type": "stdio"
+    },
+    "markitdown": {
+      "command": "uvx",
+      "args": [
+        "markitdown-mcp==0.0.1a4"
+      ],
+      "type": "stdio"
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "@upstash/context7-mcp@1.0.31"
+      ],
+      "env": {
+        "CONTEXT7_API_KEY": "${input:CONTEXT7_API_KEY}"
+      },
+      "type": "stdio"
+    },
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PAT}"
+      }
+    },
+    "azure": {
+      "type": "stdio",
+      "command": "azmcp",
+      "args": [
+        "server",
+        "start"
+      ]
+    }
+  },
+  "imports": []
+}
